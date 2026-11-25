@@ -41,22 +41,22 @@ import { SAMPLE_SVELTE_VIEW_TYPE } from './views/sample-svelte-view.ts';
 import { SAMPLE_VIEW_TYPE } from './views/sample-view.ts';
 
 vi.mock('@mnaoumov/obsidian-lib/modals/alert', async (importOriginal) => ({
-  ...await importOriginal<typeof import('@mnaoumov/obsidian-lib/modals/alert')>(),
+  ...(await importOriginal<typeof import('@mnaoumov/obsidian-lib/modals/alert')>()),
   alert: vi.fn<() => Promise<void>>().mockResolvedValue(undefined)
 }));
 
 vi.mock('@mnaoumov/obsidian-lib/modals/confirm', async (importOriginal) => ({
-  ...await importOriginal<typeof import('@mnaoumov/obsidian-lib/modals/confirm')>(),
+  ...(await importOriginal<typeof import('@mnaoumov/obsidian-lib/modals/confirm')>()),
   confirm: vi.fn<() => Promise<boolean>>().mockResolvedValue(true)
 }));
 
 vi.mock('@mnaoumov/obsidian-lib/modals/prompt', async (importOriginal) => ({
-  ...await importOriginal<typeof import('@mnaoumov/obsidian-lib/modals/prompt')>(),
+  ...(await importOriginal<typeof import('@mnaoumov/obsidian-lib/modals/prompt')>()),
   prompt: vi.fn<() => Promise<void>>().mockResolvedValue(undefined)
 }));
 
 vi.mock('@mnaoumov/obsidian-lib/modals/select-item', async (importOriginal) => ({
-  ...await importOriginal<typeof import('@mnaoumov/obsidian-lib/modals/select-item')>(),
+  ...(await importOriginal<typeof import('@mnaoumov/obsidian-lib/modals/select-item')>()),
   selectItem: vi.fn<() => Promise<void>>().mockResolvedValue(undefined)
 }));
 

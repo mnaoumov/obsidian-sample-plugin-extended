@@ -196,7 +196,8 @@ export class SamplePluginExtendedComponent extends LayoutReadyComponent {
   }
 
   private handleSampleDomEvent($event: MouseEvent): void {
-    const tagName = $event.target instanceof HTMLElement ? $event.target.tagName : '';
+    const targetNode = $event.targetNode;
+    const tagName = targetNode?.instanceOf(HTMLElement) ? targetNode.tagName : '';
     this.pluginNoticeComponent.showNotice(`Sample DOM event: ${tagName}`);
   }
 

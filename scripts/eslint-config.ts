@@ -27,10 +27,10 @@ export const configs: Linter.Config[] = defineEslintConfigs({
            * The community directory forbids `Plugin` inside a plugin `name`, and this one carries it.
            * This repo is a TEMPLATE rather than a published plugin — it is never listed and never
            * released — and `Sample Plugin Extended` says exactly that to anyone copying it, so the word
-           * is the point rather than an oversight. The other three manifest rules stay on, which is why
-           * the checks are separate rules rather than one.
+           * is the point rather than an oversight. Upstream `validate-manifest` checks the name's words,
+           * so only `plugin` is allowed there, and every other manifest check stays on.
            */
-          'obsidian-dev-toolkit/manifest-name': 'off'
+          'obsidianmd/validate-manifest': ['error', { allowedWords: { name: ['plugin'] }, checkId: true }]
         }
       }
     ]);

@@ -4,6 +4,7 @@
   "description": "Sample Description.",
   "id": "sample-plugin-extended",
   "isDesktopOnly": false,
+  "minAppVersion": "1.15.1",
   "name": "Sample Plugin Extended",
   "version": "0.0.0"
 }
