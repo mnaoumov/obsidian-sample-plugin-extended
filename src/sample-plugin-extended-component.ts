@@ -183,9 +183,19 @@ export class SamplePluginExtendedComponent extends LayoutReadyComponent {
     this.registerModalCommands();
   }
 
+  /**
+   * Runs once, when the user turns the plugin on - not on every load. Called from `Plugin.onUserEnable`.
+   *
+   * First-time setup belongs here rather than in `onload` / `onLayoutReady`: opening the sample view on every
+   * start would bring it back each time the user closed it.
+   */
+  public onUserEnable(): void {
+    this.pluginNoticeComponent.showNotice('Thanks for enabling the plugin. Opening the sample view once.');
+    this.app.workspace.onLayoutReady(convertAsyncToSync(this.openSampleViewOnFirstEnable.bind(this)));
+  }
+
   protected override async onLayoutReady(): Promise<void> {
     this.pluginNoticeComponent.showNotice('This is executed after all plugins are loaded');
-    await this.openView(SAMPLE_VIEW_TYPE);
     await this.openView(SAMPLE_SVELTE_VIEW_TYPE);
     await this.openView(SAMPLE_REACT_VIEW_TYPE);
   }
@@ -224,8 +234,13 @@ export class SamplePluginExtendedComponent extends LayoutReadyComponent {
     this.pluginNoticeComponent.showNotice(`Sample obsidian protocol handler: ${params.action}`);
   }
 
+  private async openSampleViewOnFirstEnable(): Promise<void> {
+    await this.app.workspace.ensureSideLeaf(SAMPLE_VIEW_TYPE, 'right', { active: true, reveal: true });
+  }
+
   private async openView(viewType: string): Promise<void> {
-    await this.app.workspace.ensureSideLeaf(viewType, 'right');
+    // Not revealed or activated: a view opened on every load should not take focus from what the user is doing.
+    await this.app.workspace.ensureSideLeaf(viewType, 'right', { active: false, reveal: false });
   }
 
   private registerModalCommands(): void {
