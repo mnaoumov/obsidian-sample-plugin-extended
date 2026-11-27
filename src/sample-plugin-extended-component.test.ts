@@ -544,19 +544,35 @@ describe('SamplePluginExtendedComponent', () => {
   });
 
   describe('onLayoutReady', () => {
-    it('should show notice and call ensureSideLeaf for three views', async () => {
+    it('should show notice and open the Svelte and React views, leaving the plain view to the first enable', async () => {
       const ensureSideLeafSpy = vi.spyOn(appMock.workspace, 'ensureSideLeaf');
       await internals().onLayoutReady.call(component);
 
       expect(showNoticeMock).toHaveBeenCalledWith('This is executed after all plugins are loaded');
 
-      const EXPECTED_CALLS = 3;
-      expect(ensureSideLeafSpy).toHaveBeenCalledTimes(EXPECTED_CALLS);
       expect(ensureSideLeafSpy.mock.calls.map((call) => call[0])).toEqual([
-        SAMPLE_VIEW_TYPE,
         SAMPLE_SVELTE_VIEW_TYPE,
         SAMPLE_REACT_VIEW_TYPE
       ]);
+    });
+  });
+
+  describe('onUserEnable', () => {
+    it('should show a welcome notice and reveal the plain sample view once the layout is ready', async () => {
+      const ensureSideLeafSpy = vi.spyOn(appMock.workspace, 'ensureSideLeaf');
+      // Fire layout-ready synchronously, as it already is when the user turns the plugin on from Settings.
+      const onLayoutReadySpy = vi.fn((callback: () => void) => {
+        callback();
+      });
+      appMock.asOriginalType__().workspace.onLayoutReady = onLayoutReadySpy;
+
+      component.onUserEnable();
+
+      expect(showNoticeMock).toHaveBeenCalledWith('Thanks for enabling the plugin. Opening the sample view once.');
+      expect(onLayoutReadySpy).toHaveBeenCalledOnce();
+      await vi.waitFor(() => {
+        expect(ensureSideLeafSpy).toHaveBeenCalledWith(SAMPLE_VIEW_TYPE, 'right', { active: true, reveal: true });
+      });
     });
   });
 });

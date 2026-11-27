@@ -172,6 +172,21 @@ describe('Plugin', () => {
     expect(commandHandlers).toEqual(expect.arrayContaining([expect.any(OpenBugReportCommandHandler), expect.any(OpenDemoVaultCommandHandler)]));
   });
 
+  it('should hand onUserEnable to the sample component', async () => {
+    const onUserEnable = vi.fn();
+    vi.mocked(SamplePluginExtendedComponent).mockImplementationOnce(castTo<typeof SamplePluginExtendedComponent>(
+      // eslint-disable-next-line prefer-arrow-callback, func-names -- mock must be constructable with `new` and return a real loadable Component.
+      function (): Component {
+        return Object.assign(new Component(), { onUserEnable });
+      }
+    ));
+    const plugin = new Plugin(app.asOriginalType__(), manifest);
+    await plugin.onload();
+
+    plugin.onUserEnable();
+    expect(onUserEnable).toHaveBeenCalledOnce();
+  });
+
   it('should show a notice on unload', async () => {
     const plugin = new Plugin(app.asOriginalType__(), manifest);
     await plugin.onload();

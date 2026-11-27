@@ -21,9 +21,19 @@ import { PluginSettingsTab } from './plugin-settings-tab.ts';
 import { SamplePluginExtendedComponent } from './sample-plugin-extended-component.ts';
 
 export class Plugin extends PluginBase {
+  private samplePluginExtendedComponent?: SamplePluginExtendedComponent;
+
   public override onunload(): void {
     super.onunload();
     this.pluginNoticeComponent.showNotice('Sample plugin is being unloaded');
+  }
+
+  /**
+   * Called by Obsidian only when the user turns the plugin on, after it loads - never on an ordinary start.
+   */
+  public override onUserEnable(): void {
+    super.onUserEnable();
+    this.samplePluginExtendedComponent?.onUserEnable();
   }
 
   protected override async onloadImpl(): Promise<void> {
@@ -46,7 +56,7 @@ export class Plugin extends PluginBase {
       })
     );
 
-    this.addChild(
+    this.samplePluginExtendedComponent = this.addChild(
       new SamplePluginExtendedComponent({
         app: this.app,
         commandRegistrar: new PluginCommandRegistrar(this),
