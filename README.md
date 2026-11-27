@@ -33,9 +33,16 @@ Around the samples sits the toolchain a released plugin needs: TypeScript build,
 
 | Plugin | Features | How `Sample Plugin Extended` differs |
 | --- | --- | --- |
+| [`Abyssmith`](https://github.com/flowing-abyss/abyssmith) | Template repository for agent-driven development; agent skills, instructions and hooks; loads the plugin in a real Obsidian on desktop and Android in CI; `pnpm` | Same goal; adds: working samples of views, editor extensions and every settings component; a demo vault; leaves out: the agent skills and hooks |
+| [`Create Obsidian Plugin`](https://github.com/mnaoumov/create-obsidian-plugin) (my tool) | `npm create` wizard; presets; a choice of bundler, UI framework, linter, formatter and test runner; updates a generated project in place | Generated with it; a ready repository of working samples to read and delete from, rather than a wizard |
+| [`Gelaende51/obsidian-plugin-template`](https://github.com/Gelaende51/obsidian-plugin-template) | Template repository with an `init` script; `eslint-plugin-obsidianmd`; live-app tests on the oldest and newest Obsidian; localization with a coverage gate; a release workflow that runs the Community directory scans | Same goal; adds: working samples of views, editor extensions and every settings component; a demo vault; leaves out: the `init` script and localization |
+| [`Obsidian React Starter`](https://github.com/community-archive/obsidian-react-starter) | Archived template; a `React` view; `Babel` and `Rollup` | Covers it: a `React` view is one of three view samples; adds: a plain and a `Svelte` view, editor extensions, settings, tests and release tooling |
 | [`Obsidian Sample Plugin`](https://github.com/obsidianmd/obsidian-sample-plugin) | Official minimal template; command, modal and settings tab; no dependencies | Extends `Obsidian Sample Plugin`; adds views, editor extensions, settings components and test/lint/release tooling |
+| [`obsidian-svelte-plugin`](https://github.com/emilio-toledo/obsidian-svelte-plugin) | Template with a `Svelte` example view; `UnoCSS` (Tailwind-style classes); `bun`; hot reload | Covers its `Svelte` view; adds: a plain and a `React` view, editor extensions, settings, tests and release tooling; leaves out: utility-class CSS |
+| [`Obsidian Vite Sample Plugin`](https://github.com/tbhb/obsidian-vite-sample-plugin) | Template with samples of commands, a ribbon icon, a status bar item, settings, a modal, a view opened from `onUserEnable` and a protocol handler; `vite`, `tailwindcss`, `vitest` with Testing Library, `biome`, `pnpm` | Same goal; adds: editor extensions, `Svelte` and `React` views, every `SettingEx` component, a demo vault, desktop and Android integration tests; leaves out: `tailwindcss` |
+| [`Obsidian Vue Starter`](https://github.com/guopenghui/obsidian-vue-starter) | Template with a `Vue` 3 view; `vite`, `oxlint` | Same goal for a UI view; shows `Svelte` and `React` instead of `Vue`; adds: editor extensions, settings, tests and release tooling |
 
-Last searched for similar plugins on 2026-10-26.
+Last searched for similar plugins on 2026-11-27.
 
 ## Installation
 
