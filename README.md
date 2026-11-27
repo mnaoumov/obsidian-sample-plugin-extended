@@ -50,7 +50,15 @@ This is a template to start a plugin **from**, not a plugin to install into a va
 
 ### Generator (recommended)
 
-Use the [Obsidian Plugin Yeoman Generator](https://github.com/mnaoumov/generator-obsidian-plugin) to generate a customized copy — it fills in your plugin's name, id and author for you.
+Run [`create-obsidian-plugin`](https://mnaoumov.dev/create-obsidian-plugin/):
+
+```bash
+npm create @mnaoumov/obsidian-plugin
+```
+
+Its wizard fills in your plugin's id, name and author, and lets you choose the tooling. This template was generated with it. Its default `All-in-one Framework` preset gives you the same stack: `@mnaoumov/obsidian-lib` and the `@mnaoumov` toolkits. No preset copies the samples in this repository, so read them here. See [Getting started](https://mnaoumov.dev/create-obsidian-plugin/guides/getting-started/) for every option.
+
+The older Yeoman generator, [`generator-obsidian-plugin`](https://github.com/mnaoumov/generator-obsidian-plugin), is superseded by `create-obsidian-plugin`.
 
 ### Template
 
