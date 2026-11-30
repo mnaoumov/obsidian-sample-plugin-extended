@@ -38,7 +38,7 @@ caption: Sample with check
 require('/demoSetup.ts').runCommand(app, 'sample-with-check');
 ```
 
-Manual equivalent: run the Command Palette entry of the same name. **Sample editor** is deliberately not a button - it inserts text at the cursor, so it needs a note open in editing mode and a cursor placed in it, which is the condition it exists to demonstrate.
+Manual equivalent: run the Command Palette entry of the same name. `Sample editor` is deliberately not a button - it inserts text at the cursor, so it needs a note open in editing mode and a cursor placed in it, which is the condition it exists to demonstrate.
 
 ## Modals
 
