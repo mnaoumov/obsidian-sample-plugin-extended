@@ -74,7 +74,7 @@ By default, debug messages for this plugin (id: `sample-plugin-extended`) are hi
 
 Replace `sample-plugin-extended` with your own plugin id once you have renamed it.
 
-If you need to enable them refer to the [documentation](https://mnaoumov.dev/obsidian-lib/guides/debugging/).
+If you need to enable them, refer to the [documentation](https://mnaoumov.dev/obsidian-lib/guides/debugging/).
 
 ## Contributing
 
