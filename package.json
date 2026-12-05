@@ -40,6 +40,9 @@
   "overrides": {
     "@codemirror/state": "$@codemirror/state",
     "@codemirror/view": "$@codemirror/view",
+    "@microsoft/eslint-plugin-sdl": {
+      "eslint-plugin-n": "^17.24.0"
+    },
     "@puppeteer/browsers": "^3.2.5",
     "@vitest/coverage-v8": "$@vitest/coverage-v8",
     "deepmerge-ts": "^8.0.2",
