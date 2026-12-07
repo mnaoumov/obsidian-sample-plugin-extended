@@ -97,12 +97,12 @@ vi.mock('./sample-widget.ts', () => ({
   SampleWidget: vi.fn()
 }));
 
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { syntaxTree } from '@codemirror/language';
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { EditorView } from '@codemirror/view';
 
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { sampleStateField } from './sample-state-field.ts';
 
 describe('sampleStateField', () => {

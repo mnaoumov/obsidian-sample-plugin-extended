@@ -25,7 +25,7 @@ vi.mock('../react-components/sample-react-component.tsx', () => ({
   SampleReactComponent: vi.fn()
 }));
 
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import {
   SAMPLE_REACT_VIEW_TYPE,
   SampleReactView

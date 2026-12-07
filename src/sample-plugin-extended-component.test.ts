@@ -11,6 +11,7 @@ import type { ObsidianProtocolHandlerRegistrar } from '@mnaoumov/obsidian-lib/ob
 import type { RibbonIconRegistrar } from '@mnaoumov/obsidian-lib/ribbon-icon-registrar';
 import type { StatusBarItemRegistrar } from '@mnaoumov/obsidian-lib/status-bar-item-registrar';
 import type { ViewRegistrar } from '@mnaoumov/obsidian-lib/view-registrar';
+import type { MaybeReturn } from '@mnaoumov/typescript-lib/type';
 import type {
   Command,
   EditorSuggest,
@@ -84,16 +85,16 @@ vi.mock('@mnaoumov/obsidian-lib/react/app-context', () => ({
   useApp: vi.fn(() => ({ vault: { getName: vi.fn(() => 'TestVault') } }))
 }));
 
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { alert as mockAlert } from '@mnaoumov/obsidian-lib/modals/alert';
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { confirm as mockConfirm } from '@mnaoumov/obsidian-lib/modals/confirm';
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { prompt as mockPrompt } from '@mnaoumov/obsidian-lib/modals/prompt';
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { selectItem as mockSelectItem } from '@mnaoumov/obsidian-lib/modals/select-item';
 
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { SamplePluginExtendedComponent } from './sample-plugin-extended-component.ts';
 
 interface CheckCommand extends Command {
@@ -113,7 +114,7 @@ interface LayoutReadyComponentInternals {
 }
 
 interface PromptParams {
-  readonly valueValidator?: (value: string) => string | undefined;
+  readonly valueValidator?: (value: string) => MaybeReturn<string>;
 }
 
 // These registration methods are Obsidian `Component` methods that the test-mocks

@@ -132,10 +132,10 @@ vi.mock('./sample-widget.ts', () => ({
   SampleWidget: vi.fn()
 }));
 
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { syntaxTree } from '@codemirror/language';
 
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { sampleViewPlugin } from './sample-view-plugin.ts';
 
 describe('sampleViewPlugin', () => {

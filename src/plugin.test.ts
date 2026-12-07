@@ -122,7 +122,7 @@ vi.mock('./sample-plugin-extended-component.ts', () => ({
   })
 }));
 
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { Plugin } from './plugin.ts';
 
 describe('Plugin', () => {
