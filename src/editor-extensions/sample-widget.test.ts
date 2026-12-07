@@ -17,7 +17,7 @@ vi.mock('@codemirror/view', () => ({
   WidgetType: WidgetTypeMock
 }));
 
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import { SampleWidget } from './sample-widget.ts';
 
 describe('SampleWidget', () => {

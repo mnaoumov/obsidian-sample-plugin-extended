@@ -2,6 +2,7 @@ import type { PluginNoticeComponent } from '@mnaoumov/obsidian-lib/components/pl
 import type { PluginSettingsState } from '@mnaoumov/obsidian-lib/components/plugin-settings-component';
 import type { DataHandler } from '@mnaoumov/obsidian-lib/data-handler';
 import type { PluginEventSource } from '@mnaoumov/obsidian-lib/plugin/plugin-event-source';
+import type { MaybeReturn } from '@mnaoumov/typescript-lib/type';
 
 import { PluginSettingsComponentBase } from '@mnaoumov/obsidian-lib/components/plugin-settings-component';
 import { castTo } from '@mnaoumov/typescript-lib/object-utils';
@@ -30,7 +31,7 @@ interface ProtectedBase {
 
 interface RegisteredValidator {
   readonly key: string;
-  readonly validator: (value: string) => string | undefined;
+  readonly validator: (value: string) => MaybeReturn<string>;
 }
 
 const protectedBasePrototype = castTo<ProtectedBase>(PluginSettingsComponentBase.prototype);

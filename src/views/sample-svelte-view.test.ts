@@ -34,7 +34,7 @@ vi.mock('../svelte-components/sample-svelte-component.svelte', () => ({
   default: vi.fn()
 }));
 
-// eslint-disable-next-line import-x/first, import-x/imports-first -- vi.mock must precede imports.
+// eslint-disable-next-line import-x/first -- vi.mock must precede imports.
 import {
   SAMPLE_SVELTE_VIEW_TYPE,
   SampleSvelteView
