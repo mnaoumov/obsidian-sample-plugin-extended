@@ -19,9 +19,32 @@ const DEMO_VAULT_TEST_FILES = 'src/**/*.demo-vault.integration.test.ts';
  */
 const DEMO_VAULT_TIMEOUT_IN_MILLISECONDS = 600_000;
 
+/**
+ * The README's hero film, which writes PNG frames into `demo-films/` for `encode-demo-films`
+ * (`npm run capture:films`).
+ *
+ * Named `*.desktop-capture.` rather than `*.desktop.` so it matches NONE of the standard project globs:
+ * recording is an explicit operation, not something every `npm run test:integration` does.
+ */
+const FILMS_CAPTURE_DESKTOP_TEST_FILES = 'src/**/modals.desktop-capture.integration.test.ts';
+
+/**
+ * The film is one test of seven frames, each behind several round trips and a render settle, which is
+ * more than the desktop project's default budget for a single test.
+ */
+const FILMS_CAPTURE_TIMEOUT_IN_MILLISECONDS = 300_000;
+
 export const config = defineObsidianPluginVitestConfig({
   customProjects(context: ObsidianPluginVitestConfigContext): TestProjectConfiguration[] {
     return [
+      {
+        test: {
+          ...context.desktop,
+          include: [FILMS_CAPTURE_DESKTOP_TEST_FILES],
+          name: 'capture-films:desktop',
+          testTimeout: FILMS_CAPTURE_TIMEOUT_IN_MILLISECONDS
+        }
+      },
       {
         test: {
           ...context.desktop,
