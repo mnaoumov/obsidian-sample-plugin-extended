@@ -2,30 +2,65 @@
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/mnaoumov) [![GitHub release](https://img.shields.io/github/v/release/mnaoumov/obsidian-sample-plugin-extended)](https://github.com/mnaoumov/obsidian-sample-plugin-extended/releases) [![GitHub downloads](https://img.shields.io/github/downloads/mnaoumov/obsidian-sample-plugin-extended/total)](https://github.com/mnaoumov/obsidian-sample-plugin-extended/releases) [![Minimum Obsidian version](https://img.shields.io/github/manifest-json/minAppVersion/mnaoumov/obsidian-sample-plugin-extended?label=Obsidian)](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/main/manifest.json) [![Coverage: 100%](https://img.shields.io/badge/coverage-100%25-brightgreen)](https://github.com/mnaoumov/obsidian-sample-plugin-extended)
 
-The official [Obsidian Sample Plugin](https://github.com/obsidianmd/obsidian-sample-plugin/) shows you one command and a modal, and leaves the rest of a plugin to you: a settings tab, custom views, editor extensions, tests, linting, releases. Every plugin then reinvents them slightly differently.
+A template for [Obsidian](https://obsidian.md/) plugins with every common building block already wired up as a working sample, so you delete what you do not need instead of researching what you do.
 
-This is a **template plugin** for [Obsidian](https://obsidian.md/) with all of that already wired up. Each feature it ships is a working sample of one building block — so you delete what you do not need instead of researching what you do.
+<!-- markdownlint-disable MD033 -->
 
-## Demo vault
+<a href="https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/images/films/modals.mp4"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/mnaoumov/obsidian-sample-plugin-extended/HEAD/images/films/modals.png"><img src="images/films/modals.gif" alt="Show confirm modal opens a dialog whose OK reports true in a notice, then Show select item modal is narrowed to Item 3 by typing and Enter picks it" width="600"></picture></a>
 
-**The documentation is a demo vault.** Every sample feature has a note that explains what it does and how it is wired, so you can see each building block working before you start deleting.
+<!-- markdownlint-enable MD033 -->
 
-**[Start reading here](<./demo-vault/00 Start.md>)** — it is plain markdown, so it works on `GitHub` with nothing installed.
+- Commands, a ribbon icon, a status bar item and ready-made modals, each a working sample.
+- Editor extensions: an editor suggest, a CodeMirror widget, a code-block processor and a Markdown post-processor.
+- The same side view built three ways: plain, `Svelte` and `React`.
+- A settings tab covering every `SettingEx` component.
+- The toolchain a released plugin needs: build, unit and integration tests, `ESLint`, `dprint`, `cspell` and releases.
 
-A copy of the vault ships with every release. You can access it via any of the following:
+## Quick start
 
-1. Running the `Sample Plugin Extended: Open demo vault` command, on desktop. The command is not available on mobile, so use the next option there.
-2. Downloading `sample-plugin-extended-demo-vault.zip` from the [Releases](https://github.com/mnaoumov/obsidian-sample-plugin-extended/releases). It unzips into a single `sample-plugin-extended-demo-vault-<version>` folder.
-3. Browsing its source in [`demo-vault/`](./demo-vault/README.md) in this repository.
+1. Start your plugin from this template: run `npm create @mnaoumov/obsidian-plugin`, whose wizard fills in your plugin's id, name and author, or use `GitHub`'s `Use this template` button to copy this repository.
+2. In a copy made with the button, text search for all `Sample` words and replace them, then delete the `.template` marker file from the repository root, which stops `npm run version` releasing the template itself.
+3. Read the sample of each building block your plugin needs, and delete the rest.
 
-## What it demonstrates
+The documentation is an interactive demo vault, with a note per building block and buttons that run its samples. You can open it by:
 
-- **Commands, ribbon icon, status bar and the `@mnaoumov/obsidian-lib` modals** — plain, editor-scoped and checked commands, plus alert, confirm, prompt and select-item dialogs. [01 Commands and modals](<./demo-vault/01 Commands and modals.md>)
-- **Editor and renderer extensions** — an editor suggest, a CodeMirror widget, a code-block processor, a Markdown post-processor and an `obsidian://` protocol handler. [02 Editor features](<./demo-vault/02 Editor features.md>)
-- **Custom views** — the same side view built three ways: a plain `ItemView`, a [Svelte](https://svelte.dev/) component and a [React](https://react.dev/) component. The plain view opens once, from `onUserEnable`, the hook Obsidian calls only when the user turns the plugin on. [03 Views](<./demo-vault/03 Views.md>)
-- **A settings tab covering every `SettingEx` component** — text, numbers, toggles, dropdowns, dates and colors, each with the key it stores. [04 Settings](<./demo-vault/04 Settings.md>)
+1. [Browsing it online](https://mnaoumov.dev/obsidian-sample-plugin-extended/), with nothing installed.
+2. Running the `Sample Plugin Extended: Open demo vault` command, on desktop.
+3. Downloading `sample-plugin-extended-demo-vault.zip` from the [Releases](https://github.com/mnaoumov/obsidian-sample-plugin-extended/releases).
 
-Around the samples sits the toolchain a released plugin needs: TypeScript build, unit and integration tests, `ESLint`, `dprint`, `cspell`, and the release scripts from [`@mnaoumov/obsidian-dev-toolkit`](https://github.com/mnaoumov/obsidian-dev-toolkit).
+## Feature tour
+
+### Commands and modals
+
+Plain, editor-scoped and checked commands, a ribbon icon and a status bar item, each showing a notice so you can see it fired. The `@mnaoumov/obsidian-lib` modals cover alert, confirm, prompt with validation, and select item.
+
+More: [Commands and modals](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/commands-and-modals/)
+
+### Editor features
+
+An editor suggest, a CodeMirror view plugin and state field, a code-block processor, a Markdown post-processor and an `obsidian://` protocol handler.
+
+More: [Editor features](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/editor-features/)
+
+### Views
+
+The same side view is built three ways: a plain `ItemView`, a [Svelte](https://svelte.dev/) component and a [React](https://react.dev/) component. The plain view opens once, from `onUserEnable`, the hook Obsidian calls only when the user turns the plugin on.
+
+More: [Views](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/views/)
+
+### Settings
+
+A settings tab covering every `SettingEx` component: text, numbers, toggles, dropdowns, dates and colors, each with the key it stores.
+
+More: [Settings](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/settings/)
+
+## Documentation
+
+- [Documentation](https://mnaoumov.dev/obsidian-sample-plugin-extended/): the demo vault as a website, one guide per building block.
+- [Commands and modals](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/commands-and-modals/), [Editor features](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/editor-features/), [Views](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/views/) and [Settings](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/settings/): the samples.
+- [Getting started with `create-obsidian-plugin`](https://mnaoumov.dev/create-obsidian-plugin/guides/getting-started/): every option of the generator. Its default `All-in-one Framework` preset gives the same stack, `@mnaoumov/obsidian-lib` and the `@mnaoumov` toolkits, but no preset copies the samples in this repository.
+- [Debugging](https://mnaoumov.dev/obsidian-lib/guides/debugging/): debug messages for this plugin (id: `sample-plugin-extended`) are hidden by default. Replace `sample-plugin-extended` with your own plugin id once you have renamed it.
+- [Contributing](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/CONTRIBUTING.md)
 
 ## See also
 
@@ -43,42 +78,6 @@ Around the samples sits the toolchain a released plugin needs: TypeScript build,
 | [`Obsidian Vue Starter`](https://github.com/guopenghui/obsidian-vue-starter) | Template with a `Vue` 3 view; `vite`, `oxlint` | Same goal for a UI view; shows `Svelte` and `React` instead of `Vue`; adds: editor extensions, settings, tests and release tooling |
 
 Last searched for similar plugins on 2026-11-27.
-
-## Installation
-
-This is a template to start a plugin **from**, not a plugin to install into a vault. Two ways to use it:
-
-### Generator (recommended)
-
-Run [`create-obsidian-plugin`](https://mnaoumov.dev/create-obsidian-plugin/):
-
-```bash
-npm create @mnaoumov/obsidian-plugin
-```
-
-Its wizard fills in your plugin's id, name and author, and lets you choose the tooling. This template was generated with it. Its default `All-in-one Framework` preset gives you the same stack: `@mnaoumov/obsidian-lib` and the `@mnaoumov` toolkits. No preset copies the samples in this repository, so read them here. See [Getting started](https://mnaoumov.dev/create-obsidian-plugin/guides/getting-started/) for every option.
-
-The older Yeoman generator, [`generator-obsidian-plugin`](https://github.com/mnaoumov/generator-obsidian-plugin), is superseded by `create-obsidian-plugin`.
-
-### Template
-
-Use `GitHub`'s `Use this template` button to create your own copy of this repository.
-
-Don't forget to text search for all `Sample` words and replace them accordingly.
-
-Then delete the `.template` marker file from the repository root. While it exists, `npm run version` refuses to run, which is what stops the template from releasing itself.
-
-## Debugging
-
-By default, debug messages for this plugin (id: `sample-plugin-extended`) are hidden.
-
-Replace `sample-plugin-extended` with your own plugin id once you have renamed it.
-
-If you need to enable them, refer to the [documentation](https://mnaoumov.dev/obsidian-lib/guides/debugging/).
-
-## Contributing
-
-Contributions are welcome — see [CONTRIBUTING](./CONTRIBUTING.md) to get set up.
 
 ## Support
 
