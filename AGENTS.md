@@ -12,9 +12,9 @@ Filing from the CLI or the API (`gh issue create --body`, or an AI agent filing 
 
 `Sample Plugin Extended` is a showcase/template plugin demonstrating the plugin setup built on `@mnaoumov/obsidian-lib` and the `@mnaoumov` toolkits, including a sample `Svelte` UI component.
 
-## The documentation site is the demo vault
+## No documentation site
 
-`https://mnaoumov.dev/obsidian-sample-plugin-extended/` is built from `demo-vault/` by `npm run docs:build` (`buildPluginDocsSite` from `@mnaoumov/obsidian-dev-toolkit/docs-site/plugin-docs-site`, configured in `scripts/docs-site-config.ts`), and deployed by `.github/workflows/build-pages.yml` on each release or a dispatch on `main`. A numbered vault-root note becomes `guides/<slug>/` with its number dropped (`01 Commands and modals.md` is `guides/commands-and-modals/`), `00 Start.md` is the home page, and other notes are pages under `vault/`. Renaming a numbered note therefore moves its URL, which the README links to. The generated pages under `docs/src/content/docs/` are gitignored. A file under `_assets/` is never published, so a note embeds its media from `demo-vault/attachments/`. A plugin scaffolded from this template points `repo` and `title` in `scripts/docs-site-config.ts` at itself, and enables `GitHub Pages` with source `GitHub Actions` before its first deploy.
+Unlike the other workspace plugins, this template has no docs site: it is a starting point that plugin authors copy, not a product people install, so its README is all the documentation it needs. The README's Documentation list links the demo-vault notes on `GitHub` (`demo-vault/01 Commands and modals.md` and its siblings), so renaming a numbered note breaks those links. A plugin scaffolded from this template adds its own docs site (`buildPluginDocsSite` from `@mnaoumov/obsidian-dev-toolkit/docs-site/plugin-docs-site`) when it is released.
 
 ## The README hero film
 
