@@ -14,7 +14,7 @@ Filing from the CLI or the API (`gh issue create --body`, or an AI agent filing 
 
 ## No documentation site
 
-Unlike the other workspace plugins, this template has no docs site: it is a starting point that plugin authors copy, not a product people install, so its README is all the documentation it needs. The README's Documentation list links the demo-vault notes on `GitHub` (`demo-vault/01 Commands and modals.md` and its siblings), so renaming a numbered note breaks those links. A plugin scaffolded from this template adds its own docs site (`buildPluginDocsSite` from `@mnaoumov/obsidian-dev-toolkit/docs-site/plugin-docs-site`) when it is released.
+Unlike the other workspace plugins, this template has no docs site: it is a starting point that plugin authors copy, not a product people install, so its README is all the documentation it needs. The README's Documentation list links the demo-vault notes on `GitHub` (`demo-vault/01 Commands and modals.md` and its siblings), so renaming a numbered note breaks those links. A plugin scaffolded from this template adds its own docs site (`buildPluginDocsSite` from `@mnaoumov/obsidian-dev-toolkit/docs-site/plugin-docs-site`) when it is released. The `plugin-readme-shape` `markdownlint` rule is told so with `hasDocsSite: false` in `scripts/markdownlint-cli2-config.ts`, which makes it accept Quick start and Documentation links into `demo-vault/` instead of `mnaoumov.dev/<repo>/`; a scaffolded plugin drops that option when it adds its site.
 
 ## The README hero film
 
