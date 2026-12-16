@@ -24,7 +24,7 @@ A template for [Obsidian](https://obsidian.md/) plugins with every common buildi
 
 The documentation is an interactive demo vault, with a note per building block and buttons that run its samples. You can open it by:
 
-1. [Browsing it online](https://mnaoumov.dev/obsidian-sample-plugin-extended/), with nothing installed.
+1. [Reading its notes on GitHub](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/demo-vault/00%20Start.md), with nothing installed.
 2. Running the `Sample Plugin Extended: Open demo vault` command, on desktop.
 3. Downloading `sample-plugin-extended-demo-vault.zip` from the [Releases](https://github.com/mnaoumov/obsidian-sample-plugin-extended/releases).
 
@@ -34,30 +34,30 @@ The documentation is an interactive demo vault, with a note per building block a
 
 Plain, editor-scoped and checked commands, a ribbon icon and a status bar item, each showing a notice so you can see it fired. The `@mnaoumov/obsidian-lib` modals cover alert, confirm, prompt with validation, and select item.
 
-More: [Commands and modals](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/commands-and-modals/)
+More: [Commands and modals](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/demo-vault/01%20Commands%20and%20modals.md)
 
 ### Editor features
 
 An editor suggest, a CodeMirror view plugin and state field, a code-block processor, a Markdown post-processor and an `obsidian://` protocol handler.
 
-More: [Editor features](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/editor-features/)
+More: [Editor features](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/demo-vault/02%20Editor%20features.md)
 
 ### Views
 
 The same side view is built three ways: a plain `ItemView`, a [Svelte](https://svelte.dev/) component and a [React](https://react.dev/) component. The plain view opens once, from `onUserEnable`, the hook Obsidian calls only when the user turns the plugin on.
 
-More: [Views](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/views/)
+More: [Views](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/demo-vault/03%20Views.md)
 
 ### Settings
 
 A settings tab covering every `SettingEx` component: text, numbers, toggles, dropdowns, dates and colors, each with the key it stores.
 
-More: [Settings](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/settings/)
+More: [Settings](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/demo-vault/04%20Settings.md)
 
 ## Documentation
 
-- [Documentation](https://mnaoumov.dev/obsidian-sample-plugin-extended/): the demo vault as a website, one guide per building block.
-- [Commands and modals](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/commands-and-modals/), [Editor features](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/editor-features/), [Views](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/views/) and [Settings](https://mnaoumov.dev/obsidian-sample-plugin-extended/guides/settings/): the samples.
+- [Demo vault](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/demo-vault/00%20Start.md): the documentation, one note per building block.
+- [Commands and modals](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/demo-vault/01%20Commands%20and%20modals.md), [Editor features](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/demo-vault/02%20Editor%20features.md), [Views](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/demo-vault/03%20Views.md) and [Settings](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/demo-vault/04%20Settings.md): the samples.
 - [Getting started with `create-obsidian-plugin`](https://mnaoumov.dev/create-obsidian-plugin/guides/getting-started/): every option of the generator. Its default `All-in-one Framework` preset gives the same stack, `@mnaoumov/obsidian-lib` and the `@mnaoumov` toolkits, but no preset copies the samples in this repository.
 - [Debugging](https://mnaoumov.dev/obsidian-lib/guides/debugging/): debug messages for this plugin (id: `sample-plugin-extended`) are hidden by default. Replace `sample-plugin-extended` with your own plugin id once you have renamed it.
 - [Contributing](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/HEAD/CONTRIBUTING.md)
