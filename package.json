@@ -63,7 +63,7 @@
     "@codemirror/language": "6.12.3",
     "@codemirror/state": "6.7.6",
     "@codemirror/view": "6.43.13",
-    "@mnaoumov/obsidian-dev-toolkit": "^16.1.0",
+    "@mnaoumov/obsidian-dev-toolkit": "^16.2.0",
     "@mnaoumov/typescript-dev-toolkit": "^15.1.2",
     "@mnaoumov/typescript-test-toolkit": "^1.2.0",
     "@obsidian-typings/obsidian-public-latest": "^6.65.0",
