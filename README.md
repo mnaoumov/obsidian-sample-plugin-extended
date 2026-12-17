@@ -19,7 +19,7 @@ A template for [Obsidian](https://obsidian.md/) plugins with every common buildi
 ## Quick start
 
 1. Start your plugin from this template: run `npm create @mnaoumov/obsidian-plugin`, whose wizard fills in your plugin's id, name and author, or use `GitHub`'s `Use this template` button to copy this repository.
-2. In a copy made with the button, text search for all `Sample` words and replace them, then delete the `.template` marker file from the repository root, which stops `npm run version` releasing the template itself.
+2. In a copy made with the button, text search for all `Sample` words and replace them, then delete the `.template` marker file from the repository root, which stops `npm run release` releasing the template itself.
 3. Read the sample of each building block your plugin needs, and delete the rest.
 
 The documentation is an interactive demo vault, with a note per building block and buttons that run its samples. You can open it by:
