@@ -1,7 +1,7 @@
 {
   "author": "sampleAuthorGitHubName",
   "authorUrl": "https://github.com/sampleAuthorGitHubName/",
-  "description": "Sample Description.",
+  "description": "Starts a plugin with every common building block already wired up as a working sample, so you delete what you do not need instead of researching what you do.",
   "id": "sample-plugin-extended",
   "isDesktopOnly": false,
   "minAppVersion": "1.15.1",

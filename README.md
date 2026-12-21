@@ -2,7 +2,7 @@
 
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/mnaoumov) [![GitHub release](https://img.shields.io/github/v/release/mnaoumov/obsidian-sample-plugin-extended)](https://github.com/mnaoumov/obsidian-sample-plugin-extended/releases) [![GitHub downloads](https://img.shields.io/github/downloads/mnaoumov/obsidian-sample-plugin-extended/total)](https://github.com/mnaoumov/obsidian-sample-plugin-extended/releases) [![Minimum Obsidian version](https://img.shields.io/github/manifest-json/minAppVersion/mnaoumov/obsidian-sample-plugin-extended?label=Obsidian)](https://github.com/mnaoumov/obsidian-sample-plugin-extended/blob/main/manifest.json) [![Coverage: 100%](https://img.shields.io/badge/coverage-100%25-brightgreen)](https://github.com/mnaoumov/obsidian-sample-plugin-extended)
 
-A template for [Obsidian](https://obsidian.md/) plugins with every common building block already wired up as a working sample, so you delete what you do not need instead of researching what you do.
+Starts a plugin with every common building block already wired up as a working sample, so you delete what you do not need instead of researching what you do.
 
 <!-- markdownlint-disable MD033 -->
 
