@@ -1,7 +1,6 @@
 {
   "name": "sample-plugin-extended",
   "version": "0.0.0",
-  "description": "Sample Description.",
   "keywords": [],
   "homepage": "https://github.com/mnaoumov/obsidian-sample-plugin-extended#readme",
   "bugs": "https://github.com/mnaoumov/obsidian-sample-plugin-extended/issues",
