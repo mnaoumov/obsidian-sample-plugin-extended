@@ -12,6 +12,7 @@
     "Abyssmith",
     "asar",
     "dblclick",
+    "domutils",
     "dprint",
     "edgedriver",
     "esbuild",
@@ -32,6 +33,9 @@
     "tsbuildinfo",
     "unvalidated",
     "wdio"
+  ],
+  "ignoreRegExpList": [
+    "/GHSA(-[0-9a-z]{4}){3}/g"
   ],
   "ignoreWords": [],
   "import": [],
