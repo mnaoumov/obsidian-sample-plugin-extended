@@ -167,7 +167,7 @@ describe('Plugin', () => {
     const plugin = new Plugin(app.asOriginalType__(), manifest);
     await plugin.onload();
 
-    // The handlers are built lazily by a factory, and the base registers
+    // The handlers are built on demand by a factory, and the base registers
     // its own batch through the same spy - so build every batch and look across them.
     const commandHandlers = registerCommandHandlers.mock.calls
       .flatMap(([commandHandlerFactory]) => castTo<() => unknown[]>(commandHandlerFactory)());
