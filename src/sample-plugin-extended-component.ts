@@ -149,7 +149,7 @@ export class SamplePluginExtendedComponent extends LayoutReadyComponent {
 
     this.markdownCodeBlockProcessorRegistrar.registerMarkdownCodeBlockProcessor({
       handler: this.handleSampleCodeBlockProcessor.bind(this),
-      language: 'sample-code-block-processor'
+      language: 'sample-plugin-extended-code-block'
     });
 
     this.markdownPostProcessorRegistrar.registerMarkdownPostProcessor({

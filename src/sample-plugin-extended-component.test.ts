@@ -305,7 +305,7 @@ describe('SamplePluginExtendedComponent', () => {
     it('should register markdown code block processor', () => {
       component.onload();
       const params = registerMarkdownCodeBlockProcessorSpy.mock.calls[0]?.[0];
-      expect(params?.language).toBe('sample-code-block-processor');
+      expect(params?.language).toBe('sample-plugin-extended-code-block');
       expect(params?.handler).toBeTypeOf('function');
     });
 
