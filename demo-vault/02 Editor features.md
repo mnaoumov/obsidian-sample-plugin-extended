@@ -12,9 +12,9 @@ The plugin adds a CodeMirror editor extension that decorates the editor with a s
 
 ## Sample code block
 
-In **reading view**, the fenced block below is replaced by the text `Sample code block processor`, because the plugin registers a handler for the `sample-code-block-processor` language:
+In **reading view**, the fenced block below is replaced by the text `Sample code block processor`, because the plugin registers a handler for the `sample-plugin-extended-code-block` language:
 
-```sample-code-block-processor
+```sample-plugin-extended-code-block
 This raw content is replaced when the note is rendered.
 ```
 
