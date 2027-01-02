@@ -24,14 +24,14 @@ Double-click anywhere in the app. The plugin listens for the DOM `dblclick` even
 
 Each of those is one press from here. Watch the top-right corner for the notice:
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Sample
 ---
 require('/demoSetup.ts').runCommand(app, 'sample');
 ```
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Sample with check
 ---
@@ -55,35 +55,35 @@ These commands open the modal helpers shipped by `@mnaoumov/obsidian-lib`:
 - **Show select item modal**
   - a fuzzy picker over `Item 1`, `Item 2`, `Item 3`.
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Show sample modal
 ---
 require('/demoSetup.ts').runCommand(app, 'show-sample-modal');
 ```
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Show alert modal
 ---
 require('/demoSetup.ts').runCommand(app, 'show-alert-modal');
 ```
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Show confirm modal
 ---
 require('/demoSetup.ts').runCommand(app, 'show-confirm-modal');
 ```
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Show prompt modal
 ---
 require('/demoSetup.ts').runCommand(app, 'show-prompt-modal');
 ```
 
-```code-button
+```codescript-toolkit-button
 ---
 caption: Show select item modal
 ---
